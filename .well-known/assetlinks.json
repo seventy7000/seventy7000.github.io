@@ -1,8 +1,15 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.seventy7000.twa",
-        "sha256_cert_fingerprints": ["FE:23:27:8E:35:76:3D:99:87:2E:E4:A0:86:38:29:BC:6B:F0:98:C7:E5:E1:F6:9C:DF:2E:AD:F5:50:E2:9A:0E"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.seventy7000.twa",
+      "sha256_cert_fingerprints": [
+        "FE:23:27:8E:35:76:3D:99:87:2E:E4:A0:86:38:29:BC:6B:F0:98:C7:E5:E1:F6:9C:DF:2E:AD:F5:50:E2:9A:0E",
+        "08:A0:45:AF:86:B7:3A:3C:D7:6F:80:1A:62:AF:44:A8:39:A9:A8:39:4B:75:63:0D:B5:C5:8F:A9:59:76:1B:2A",
+        "B5:74:35:89:EB:FE:4B:2F:76:8A:14:BA:BD:DC:B0:CC:54:F8:46:8F:6E:97:84:88:01:28:7E:78:72:86:83:F7",
+        "A6:36:9D:77:24:5B:0D:28:4C:82:88:51:A2:36:32:6F:00:68:E3:4C:47:AB:5A:5F:C2:CF:8E:96:89:F2:4D:8A"
+      ]
+    }
+  }
+]
